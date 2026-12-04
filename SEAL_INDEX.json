@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e187-strengthened-learner-2026-11-24": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e187-strengthened-learner-2026-11-24/",
+   "decision_id": "fd_50b904eb30244489820701a0",
+   "ip_flagged": 0,
+   "merkle_root": "772ab7df5903bf3c5e5459fc1bec795343e63a4aea91bf10657f19013c0054f0",
+   "seal_label": "OMEGA-000000144",
+   "seal_number": 144,
+   "sealed_at": "2026-11-24T17:27:56Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e187_offline.py: exit 0 \u00b7 E187: 33/33 checks OK"
+  }
+ }
+}
